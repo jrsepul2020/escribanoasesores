@@ -1220,3 +1220,21 @@ footer span {
 footer h3 {
   font-weight: 700;
 }
+
+/* Pie: reparto proporcional usando todo el ancho del contenedor */
+@media (min-width: 1024px) {
+  .footer-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    column-gap: clamp(2.5rem, 4vw, 4.5rem);
+  }
+
+  .footer-cols {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.35fr);
+    column-gap: clamp(1.5rem, 2.5vw, 3rem);
+    padding-left: clamp(2rem, 3vw, 3.5rem);
+  }
+
+  .footer-about {
+    max-width: 34ch;
+  }
+}
