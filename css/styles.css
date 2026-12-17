@@ -5,8 +5,8 @@
    Reglas de maquetación fluida: usar el ancho de la pantalla
    ========================================================================== */
 :root {
-  --container: min(92vw, 1760px);
-  --gutter: clamp(20px, 4vw, 64px);
+  --container: min(88vw, 1600px);
+  --gutter: clamp(20px, 3.5vw, 56px);
 }
 
 .container {
@@ -1068,4 +1068,155 @@ button.bg-gold:hover {
 .wa-float svg {
   width: 1.9rem;
   height: 1.9rem;
+}
+
+/* ==========================================================================
+   Contacto: formulario a la izquierda en escritorio, más ancho y con más aire
+   ========================================================================== */
+.contact-form-title {
+  margin-bottom: 1.35rem;
+  font-size: clamp(1.45rem, 1.1rem + 1vw, 1.95rem);
+  line-height: 1.15;
+  color: var(--navy);
+}
+
+@media (min-width: 1024px) {
+  #contacto .contacto-grid {
+    grid-template-columns: minmax(0, 40rem) minmax(0, 1fr);
+    padding-inline: clamp(16px, 2.5vw, 40px);
+    padding-block: clamp(96px, 10vw, 200px);
+  }
+
+  #contacto .contacto-grid > form {
+    order: -1;
+  }
+}
+
+@media (min-width: 1600px) {
+  #contacto .contacto-grid {
+    grid-template-columns: minmax(0, 46rem) minmax(0, 1fr);
+  }
+}
+
+/* Testimonios: siempre 2 filas equilibradas (3+3) en pantallas anchas */
+@media (min-width: 900px) {
+  .reviews-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 899px) {
+  .reviews-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* CTA: título a la izquierda y texto + botón juntos a la derecha */
+.cta-card__top {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  align-items: end;
+  gap: 1.5rem 3rem;
+}
+
+.cta-card__action {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.25rem;
+}
+
+.cta-card__action .cta-card__text {
+  margin-top: 0;
+}
+
+@media (max-width: 767px) {
+  .cta-card__top {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Botón "Contactar" de la cabecera con borde */
+.site-header .btn-white-text {
+  border: 1px solid color-mix(in oklab, var(--cream) 65%, transparent);
+}
+
+/* Datos de contacto de "Estamos aquí para ayudarte" en negrita */
+#contacto .contacto-grid > div > ul a,
+#contacto .contacto-grid > div > ul li > span:not(.grid) {
+  font-weight: 600;
+}
+
+/* Teléfono de la cabecera en blanco y con borde de botón */
+.header-phone {
+  padding: 0 1rem;
+  border: 1px solid color-mix(in oklab, #ffffff 70%, transparent);
+  color: #ffffff;
+}
+
+.header-phone svg {
+  color: #ffffff;
+}
+
+.header-phone:hover {
+  background: color-mix(in oklab, #ffffff 12%, transparent);
+  color: #ffffff;
+}
+
+/* Borde blanco en todos los botones dorados */
+a.bg-gold,
+button.bg-gold,
+.cta-btn,
+.cookie-btn--primary {
+  border: 1px solid #ffffff;
+}
+
+/* Pie: área del logo más estrecha y más sitio para Información */
+@media (min-width: 640px) {
+  .footer-cols {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.35fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .footer-grid {
+    grid-template-columns: minmax(0, 16rem) minmax(0, 1fr);
+  }
+}
+
+/* El botón de la cabecera también con borde blanco */
+.site-header .btn-white-text {
+  border: 1px solid #ffffff;
+}
+
+
+/* Áreas con fondo blanco roto (antes beige) */
+:root {
+  --secondary: oklch(99.2% 0.003 85);
+}
+
+/* Páginas interiores: título de cabecera y espacio en páginas vacías */
+.page-hero-title {
+  font-size: clamp(2.4rem, 1.6rem + 3vw, 4.25rem);
+  line-height: 1.05;
+  font-weight: 700;
+  color: var(--cream);
+}
+
+.page-empty {
+  min-height: clamp(3rem, 8vw, 6rem);
+}
+
+
+/* Pie de página: todos los textos en negrita */
+footer,
+footer a,
+footer li,
+footer p,
+footer span {
+  font-weight: 600;
+}
+
+footer h3 {
+  font-weight: 700;
 }
