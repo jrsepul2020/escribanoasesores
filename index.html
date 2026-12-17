@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Escribano Asesores · Tu tranquilidad empieza con un buen asesoramiento</title>
+  <meta name="author" content="Escribano Asesores" />
+  <meta name="description" content="Asesoramiento fiscal, contable, laboral y jurídico en Écija. Más de 35 años acompañando a empresas, autónomos y particulares." />
+  <meta property="og:title" content="Escribano Asesores · Tu tranquilidad empieza con un buen asesoramiento" />
+  <meta property="og:description" content="Asesoramiento fiscal, contable, laboral y jurídico en Écija. Más de 35 años acompañando a empresas, autónomos y particulares." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preload" as="image" href="img/sala-reuniones.jpg" fetchpriority="high" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&amp;display=swap" />
+  <link rel="stylesheet" href="css/styles.css?v=13" />
+</head>
+<body>
+  <div id="inicio" class="min-h-screen bg-background">
+
+    <!-- Barra superior -->
+    <div class="bg-navy-deep text-cream/85">
+      <div class="container flex h-11 items-center justify-between gap-6 text-[0.8125rem]">
+        <ul class="flex min-w-0 items-center gap-6">
+          <li class="hidden items-center gap-2 sm:flex">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin size-4 text-gold" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            Écija, Sevilla
+          </li>
+          <li>
+            <a href="tel:+34954830928" class="flex items-center gap-2 hover:text-cream">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone size-4 text-gold" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg>
+              954 830 928
+            </a>
+          </li>
+          <li class="hidden items-center gap-2 sm:flex">
+            <a href="https://wa.me/34663803989" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 hover:text-cream">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle size-4 text-gold" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg>
+              663 80 39 89
+            </a>
+          </li>
+          <li class="min-w-0">
+            <a href="mailto:info@escribanoasesores.es" class="flex min-w-0 items-center gap-2 hover:text-cream">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail size-4 shrink-0 text-gold" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path><rect x="2" y="4" width="20" height="16" rx="2"></rect></svg>
+              <span class="truncate">info@escribanoasesores.es</span>
+            </a>
+          </li>
+        </ul>
+        <p class="hidden items-center gap-4 md:flex">
+          <span>Blog</span>
+          <span class="h-3.5 w-px bg-cream/30" aria-hidden="true"></span>
+          <span>Actualidad</span>
+        </p>
+      </div>
+    </div>
+
+    <!-- Cabecera -->
+    <header id="site-header" class="site-header sticky top-0 z-40">
+      <div class="container flex h-20 items-center justify-between gap-6">
+        <a aria-label="Escribano Asesores, inicio" href="#inicio">
+          <img src="img/logo-escribano.png" alt="Escribano Asesores · Écija" width="900" height="193" class="logo-header" />
+        </a>
+
+        <nav aria-label="Principal" class="hidden items-center gap-1 lg:flex">
+          <a class="rounded-full px-4 py-2 text-[0.95rem] font-medium text-navy/80 transition-colors hover:bg-accent hover:text-navy focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring" href="#inicio" aria-current="page">Inicio</a>
+
+          <div class="relative" data-dropdown>
+            <button type="button" id="dropdown-empresas-trigger" aria-haspopup="menu" aria-expanded="false" aria-controls="dropdown-empresas-menu" data-state="closed" class="rounded-full px-4 py-2 text-[0.95rem] font-medium text-navy/80 transition-colors hover:bg-accent hover:text-navy focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring inline-flex items-center gap-1.5">
+              Empresas
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down size-4" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+            </button>
+            <div id="dropdown-empresas-menu" role="menu" aria-labelledby="dropdown-empresas-trigger" aria-orientation="vertical" data-state="closed" data-side="bottom" hidden class="absolute left-0 top-full z-50 mt-2.5 max-h-[var(--radix-dropdown-menu-content-available-height)] min-w-[8rem] overflow-y-auto overflow-x-hidden rounded-md border bg-popover p-1 text-popover-foreground shadow-md data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 data-[state=closed]:zoom-out-95 data-[state=open]:zoom-in-95 data-[side=bottom]:slide-in-from-top-2 origin-(--radix-dropdown-menu-content-transform-origin) w-max min-w-56 rounded-xl p-2">
+              <a role="menuitem" tabindex="-1" href="#servicios" class="relative flex cursor-default select-none items-center gap-2 rounded-sm px-2 py-1.5 text-sm focus:outline-hidden transition-colors focus:bg-accent focus:text-accent-foreground rounded-lg px-3 py-2.5 text-[0.95rem]">Asesoría fiscal</a>
+              <a role="menuitem" tabindex="-1" href="#servicios" class="relative flex cursor-default select-none items-center gap-2 rounded-sm px-2 py-1.5 text-sm focus:outline-hidden transition-colors focus:bg-accent focus:text-accent-foreground rounded-lg px-3 py-2.5 text-[0.95rem]">Asesoría contable</a>
+              <a role="menuitem" tabindex="-1" href="#servicios" class="relative flex cursor-default select-none items-center gap-2 rounded-sm px-2 py-1.5 text-sm focus:outline-hidden transition-colors focus:bg-accent focus:text-accent-foreground rounded-lg px-3 py-2.5 text-[0.95rem]">Asesoría laboral</a>
+              <a role="menuitem" tabindex="-1" href="#servicios" class="relative flex cursor-default select-none items-center gap-2 rounded-sm px-2 py-1.5 text-sm focus:outline-hidden transition-colors focus:bg-accent focus:text-accent-foreground rounded-lg px-3 py-2.5 text-[0.95rem]">Asesoría mercantil</a>
+            </div>
+          </div>
+
+          <div class="relative" data-dropdown>
+            <button type="button" id="dropdown-particulares-trigger" aria-haspopup="menu" aria-expanded="false" aria-controls="dropdown-particulares-menu" data-state="closed" class="rounded-full px-4 py-2 text-[0.95rem] font-medium text-navy/80 transition-colors hover:bg-accent hover:text-navy focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring inline-flex items-center gap-1.5">
+              Particulares
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down size-4" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+            </button>
+            <div id="dropdown-particulares-menu" role="menu" aria-labelledby="dropdown-particulares-trigger" aria-orientation="vertical" data-state="closed" data-side="bottom" hidden class="absolute left-0 top-full z-50 mt-2.5 max-h-[var(--radix-dropdown-menu-content-available-height)] min-w-[8rem] overflow-y-auto overflow-x-hidden rounded-md border bg-popover p-1 text-popover-foreground shadow-md data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 data-[state=closed]:zoom-out-95 data-[state=open]:zoom-in-95 data-[side=bottom]:slide-in-from-top-2 origin-(--radix-dropdown-menu-content-transform-origin) w-max min-w-56 rounded-xl p-2">
+              <a role="menuitem" tabindex="-1" href="#servicios" class="relative flex cursor-default select-none items-center gap-2 rounded-sm px-2 py-1.5 text-sm focus:outline-hidden transition-colors focus:bg-accent focus:text-accent-foreground rounded-lg px-3 py-2.5 text-[0.95rem]">Asesoría fiscal</a>
+              <a role="menuitem" tabindex="-1" href="#servicios" class="relative flex cursor-default select-none items-center gap-2 rounded-sm px-2 py-1.5 text-sm focus:outline-hidden transition-colors focus:bg-accent focus:text-accent-foreground rounded-lg px-3 py-2.5 text-[0.95rem]">Asesoría jurídica</a>
+              <a role="menuitem" tabindex="-1" href="#servicios" class="relative flex cursor-default select-none items-center gap-2 rounded-sm px-2 py-1.5 text-sm focus:outline-hidden transition-colors focus:bg-accent focus:text-accent-foreground rounded-lg px-3 py-2.5 text-[0.95rem]">Herencias y sucesiones</a>
+            </div>
+          </div>
+
+          <a class="rounded-full px-4 py-2 text-[0.95rem] font-medium text-navy/80 transition-colors hover:bg-accent hover:text-navy focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring" href="#nosotros">Nosotros</a>
+          <a class="rounded-full px-4 py-2 text-[0.95rem] font-medium text-navy/80 transition-colors hover:bg-accent hover:text-navy focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring" href="#contacto">Contacto</a>
+        </nav>
+
+                <a class="header-phone" href="tel:+34954830928">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg>
+          954 830 928
+        </a>
+
+<a class="items-center justify-center gap-2 whitespace-nowrap cursor-pointer transition-colors focus-visible:outline-hidden focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 rounded-full bg-gold font-semibold text-navy shadow-(--shadow-gold) hover:bg-gold/90 focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-background px-7 text-[0.95rem] hidden h-11 lg:inline-flex btn-white-text" href="#contacto">
+          Contactar
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+        </a>
+
+        <button id="mobile-menu-open" class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium cursor-pointer transition-colors focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 hover:bg-accent hover:text-accent-foreground size-11 lg:hidden" aria-label="Abrir menú" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="mobile-menu" data-state="closed">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu size-6" aria-hidden="true"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg>
+        </button>
+      </div>
+    </header>
+
+    <main class="site-main">
+      <!-- Hero -->
+      <section class="hero relative isolate overflow-hidden bg-navy-deep text-cream">
+        <img src="img/sala-reuniones.jpg" alt="" fetchpriority="high" width="1792" height="1008" class="absolute inset-0 -z-20 size-full object-cover object-right" />
+        <div class="absolute inset-0 -z-10 bg-linear-to-r from-navy-deep via-navy-deep/85 to-navy-deep/25 lg:via-navy-deep/70 lg:to-transparent" aria-hidden="true"></div>
+        <div class="container section-y flex min-h-[34rem] flex-col justify-center md:min-h-[42rem]">
+          <div>
+            <p class="inline-flex rounded-full border border-gold/70 px-4 py-1.5 text-sm font-medium text-gold">Más de 35 años de experiencia</p>
+            <h1 class="hero-title mt-7 font-normal">
+              <span class="hero-line">Tu tranquilidad</span>
+              <span class="hero-line">empieza con un buen</span>
+              <span class="hero-line"><span class="text-gold">asesoramiento.</span></span>
+            </h1>
+            <p class="mt-7 leading-relaxed text-cream/85">Asesoramiento fiscal, contable, laboral y jurídico. Profesionales a tu lado para ayudarte a tomar las mejores decisiones.</p>
+            <div class="mt-10 flex flex-wrap gap-4">
+              <a class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer transition-colors focus-visible:outline-hidden focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 rounded-full bg-gold font-semibold text-navy shadow-(--shadow-gold) hover:bg-gold/90 focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-background h-12 px-7 text-[0.95rem] btn-white-text" href="#contacto">
+                Solicitar asesoramiento
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+              </a>
+              <a class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer transition-colors focus-visible:outline-hidden focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 rounded-full border border-cream/60 font-semibold text-cream hover:bg-cream hover:text-navy focus-visible:ring-2 h-12 px-7 text-[0.95rem]" href="tel:+34954830928"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg>954 830 928</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Servicios -->
+      <section id="servicios" class="section-y">
+        <div class="container">
+          <div class="text-center">
+            <p class="eyebrow mx-auto flex items-center justify-center gap-4 text-gold-ink">
+              <span class="h-px w-12 bg-gold" aria-hidden="true"></span>
+              Qué podemos hacer por ti
+              <span class="h-px w-12 bg-gold" aria-hidden="true"></span>
+            </p>
+            <h2 class="mt-6 text-balance">Soluciones para cada etapa de tu vida y negocio.</h2>
+            <p class="mx-auto mt-5 text-muted-foreground">Un equipo multidisciplinar para ofrecerte respuestas y soluciones.</p>
+          </div>
+          <ul class="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <li>
+              <a class="group flex h-full flex-col rounded-2xl border border-border bg-card p-8 shadow-soft transition duration-300 hover:-translate-y-1 hover:border-gold/60 hover:shadow-lift focus-visible:outline-hidden focus-visible:ring-3 focus-visible:ring-gold/50" href="#contacto">
+                <span class="grid size-14 place-items-center rounded-xl bg-accent text-gold-ink transition-colors group-hover:bg-gold group-hover:text-navy">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calculator size-7" aria-hidden="true"><rect width="16" height="20" x="4" y="2" rx="2"></rect><line x1="8" x2="16" y1="6" y2="6"></line><line x1="16" x2="16" y1="14" y2="18"></line><path d="M16 10h.01"></path><path d="M12 10h.01"></path><path d="M8 10h.01"></path><path d="M12 14h.01"></path><path d="M8 14h.01"></path><path d="M12 18h.01"></path><path d="M8 18h.01"></path></svg>
+                </span>
+                <h3 class="mt-6">Asesoría fiscal</h3>
+                <p class="mt-2.5 flex-1 leading-relaxed text-muted-foreground">Planificación y ahorro fiscal para particulares y empresas.</p>
+                <span class="mt-6 inline-flex items-center gap-2 text-[0.95rem] font-semibold text-gold-ink">
+                  Saber más
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right size-4 transition-transform group-hover:translate-x-1" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="group flex h-full flex-col rounded-2xl border border-border bg-card p-8 shadow-soft transition duration-300 hover:-translate-y-1 hover:border-gold/60 hover:shadow-lift focus-visible:outline-hidden focus-visible:ring-3 focus-visible:ring-gold/50" href="#contacto">
+                <span class="grid size-14 place-items-center rounded-xl bg-accent text-gold-ink transition-colors group-hover:bg-gold group-hover:text-navy">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chart-column-increasing size-7" aria-hidden="true"><path d="M13 17V9"></path><path d="M18 17V5"></path><path d="M3 3v16a2 2 0 0 0 2 2h16"></path><path d="M8 17v-3"></path></svg>
+                </span>
+                <h3 class="mt-6">Asesoría contable</h3>
+                <p class="mt-2.5 flex-1 leading-relaxed text-muted-foreground">Control y gestión de tu negocio.</p>
+                <span class="mt-6 inline-flex items-center gap-2 text-[0.95rem] font-semibold text-gold-ink">
+                  Saber más
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right size-4 transition-transform group-hover:translate-x-1" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="group flex h-full flex-col rounded-2xl border border-border bg-card p-8 shadow-soft transition duration-300 hover:-translate-y-1 hover:border-gold/60 hover:shadow-lift focus-visible:outline-hidden focus-visible:ring-3 focus-visible:ring-gold/50" href="#contacto">
+                <span class="grid size-14 place-items-center rounded-xl bg-accent text-gold-ink transition-colors group-hover:bg-gold group-hover:text-navy">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users size-7" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><path d="M16 3.128a4 4 0 0 1 0 7.744"></path><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><circle cx="9" cy="7" r="4"></circle></svg>
+                </span>
+                <h3 class="mt-6">Asesoría laboral</h3>
+                <p class="mt-2.5 flex-1 leading-relaxed text-muted-foreground">Nóminas y relaciones laborales.</p>
+                <span class="mt-6 inline-flex items-center gap-2 text-[0.95rem] font-semibold text-gold-ink">
+                  Saber más
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right size-4 transition-transform group-hover:translate-x-1" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="group flex h-full flex-col rounded-2xl border border-border bg-card p-8 shadow-soft transition duration-300 hover:-translate-y-1 hover:border-gold/60 hover:shadow-lift focus-visible:outline-hidden focus-visible:ring-3 focus-visible:ring-gold/50" href="#contacto">
+                <span class="grid size-14 place-items-center rounded-xl bg-accent text-gold-ink transition-colors group-hover:bg-gold group-hover:text-navy">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scale size-7" aria-hidden="true"><path d="M12 3v18"></path><path d="m19 8 3 8a5 5 0 0 1-6 0zV7"></path><path d="M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1"></path><path d="m5 8 3 8a5 5 0 0 1-6 0zV7"></path><path d="M7 21h10"></path></svg>
+                </span>
+                <h3 class="mt-6">Asesoría jurídica</h3>
+                <p class="mt-2.5 flex-1 leading-relaxed text-muted-foreground">Defensa y asesoramiento legal.</p>
+                <span class="mt-6 inline-flex items-center gap-2 text-[0.95rem] font-semibold text-gold-ink">
+                  Saber más
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right size-4 transition-transform group-hover:translate-x-1" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="group flex h-full flex-col rounded-2xl border border-border bg-card p-8 shadow-soft transition duration-300 hover:-translate-y-1 hover:border-gold/60 hover:shadow-lift focus-visible:outline-hidden focus-visible:ring-3 focus-visible:ring-gold/50" href="#contacto">
+                <span class="grid size-14 place-items-center rounded-xl bg-accent text-gold-ink transition-colors group-hover:bg-gold group-hover:text-navy">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-building2 lucide-building-2 size-7" aria-hidden="true"><path d="M10 12h4"></path><path d="M10 8h4"></path><path d="M14 21v-3a2 2 0 0 0-4 0v3"></path><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"></path><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"></path></svg>
+                </span>
+                <h3 class="mt-6">Asesoría mercantil</h3>
+                <p class="mt-2.5 flex-1 leading-relaxed text-muted-foreground">Sociedades y operaciones.</p>
+                <span class="mt-6 inline-flex items-center gap-2 text-[0.95rem] font-semibold text-gold-ink">
+                  Saber más
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right size-4 transition-transform group-hover:translate-x-1" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="group flex h-full flex-col rounded-2xl border border-border bg-card p-8 shadow-soft transition duration-300 hover:-translate-y-1 hover:border-gold/60 hover:shadow-lift focus-visible:outline-hidden focus-visible:ring-3 focus-visible:ring-gold/50" href="#contacto">
+                <span class="grid size-14 place-items-center rounded-xl bg-accent text-gold-ink transition-colors group-hover:bg-gold group-hover:text-navy">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scroll-text size-7" aria-hidden="true"><path d="M15 12h-5"></path><path d="M15 8h-5"></path><path d="M19 17V5a2 2 0 0 0-2-2H4"></path><path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3"></path></svg>
+                </span>
+                <h3 class="mt-6">Herencias y sucesiones</h3>
+                <p class="mt-2.5 flex-1 leading-relaxed text-muted-foreground">Gestiones y planificación.</p>
+                <span class="mt-6 inline-flex items-center gap-2 text-[0.95rem] font-semibold text-gold-ink">
+                  Saber más
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right size-4 transition-transform group-hover:translate-x-1" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Sectores -->
+      <section id="sectores" class="section-y bg-navy text-cream">
+        <div class="container">
+          <div class="grid gap-14 lg:grid-cols-[1fr_1.15fr] lg:gap-20">
+            <div>
+              <p class="eyebrow text-gold">Tu sector</p>
+              <h2 class="mt-5 text-balance">Adaptamos el asesoramiento a tu negocio</h2>
+              <p class="mt-7 leading-relaxed text-cream/80">Adaptamos el asesoramiento en función del tipo de negocio, estableciendo procesos diferenciados para cada caso. Tenemos sistemas específicos para profesionales, negocios de hostelería, pequeños comercios, empresas de reformas y construcción, empresas de internet, talleres, empresas exportadoras, autónomos, etc.</p>
+            </div>
+            <ul class="grid content-start gap-4 sm:grid-cols-2">
+              <li class="flex items-center gap-4 rounded-xl border border-cream/12 bg-cream/5 px-5 py-4">
+                <span class="grid size-12 shrink-0 place-items-center rounded-lg bg-gold/15 text-gold">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-briefcase-business size-6" aria-hidden="true"><path d="M12 12h.01"></path><path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path><path d="M22 13a18.15 18.15 0 0 1-20 0"></path><rect width="20" height="14" x="2" y="6" rx="2"></rect></svg>
+                </span>
+                <span class="font-display text-xl">Profesionales</span>
+              </li>
+              <li class="flex items-center gap-4 rounded-xl border border-cream/12 bg-cream/5 px-5 py-4">
+                <span class="grid size-12 shrink-0 place-items-center rounded-lg bg-gold/15 text-gold">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-utensils-crossed size-6" aria-hidden="true"><path d="m16 2-2.3 2.3a3 3 0 0 0 0 4.2l1.8 1.8a3 3 0 0 0 4.2 0L22 8"></path><path d="M15 15 3.3 3.3a4.2 4.2 0 0 0 0 6l7.3 7.3c.7.7 2 .7 2.8 0L15 15Zm0 0 7 7"></path><path d="m2.1 21.8 6.4-6.3"></path><path d="m19 5-7 7"></path></svg>
+                </span>
+                <span class="font-display text-xl">Hostelería</span>
+              </li>
+              <li class="flex items-center gap-4 rounded-xl border border-cream/12 bg-cream/5 px-5 py-4">
+                <span class="grid size-12 shrink-0 place-items-center rounded-lg bg-gold/15 text-gold">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-store size-6" aria-hidden="true"><path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5"></path><path d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"></path><path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05"></path></svg>
+                </span>
+                <span class="font-display text-xl">Pequeños comercios</span>
+              </li>
+              <li class="flex items-center gap-4 rounded-xl border border-cream/12 bg-cream/5 px-5 py-4">
+                <span class="grid size-12 shrink-0 place-items-center rounded-lg bg-gold/15 text-gold">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-hammer size-6" aria-hidden="true"><path d="m15 12-9.373 9.373a1 1 0 0 1-3.001-3L12 9"></path><path d="m18 15 4-4"></path><path d="m21.5 11.5-1.914-1.914A2 2 0 0 1 19 8.172v-.344a2 2 0 0 0-.586-1.414l-1.657-1.657A6 6 0 0 0 12.516 3H9l1.243 1.243A6 6 0 0 1 12 8.485V10l2 2h1.172a2 2 0 0 1 1.414.586L18.5 14.5"></path></svg>
+                </span>
+                <span class="font-display text-xl">Reformas y construcción</span>
+              </li>
+              <li class="flex items-center gap-4 rounded-xl border border-cream/12 bg-cream/5 px-5 py-4">
+                <span class="grid size-12 shrink-0 place-items-center rounded-lg bg-gold/15 text-gold">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-globe size-6" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path><path d="M2 12h20"></path></svg>
+                </span>
+                <span class="font-display text-xl">Empresas de internet</span>
+              </li>
+              <li class="flex items-center gap-4 rounded-xl border border-cream/12 bg-cream/5 px-5 py-4">
+                <span class="grid size-12 shrink-0 place-items-center rounded-lg bg-gold/15 text-gold">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wrench size-6" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"></path></svg>
+                </span>
+                <span class="font-display text-xl">Talleres</span>
+              </li>
+              <li class="flex items-center gap-4 rounded-xl border border-cream/12 bg-cream/5 px-5 py-4">
+                <span class="grid size-12 shrink-0 place-items-center rounded-lg bg-gold/15 text-gold">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-ship size-6" aria-hidden="true"><path d="M12 10.189V14"></path><path d="M12 2v3"></path><path d="M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6"></path><path d="M19.38 20A11.6 11.6 0 0 0 21 14l-8.188-3.639a2 2 0 0 0-1.624 0L3 14a11.6 11.6 0 0 0 2.81 7.76"></path><path d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1s1.2 1 2.5 1c2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"></path></svg>
+                </span>
+                <span class="font-display text-xl">Empresas exportadoras</span>
+              </li>
+              <li class="flex items-center gap-4 rounded-xl border border-cream/12 bg-cream/5 px-5 py-4">
+                <span class="grid size-12 shrink-0 place-items-center rounded-lg bg-gold/15 text-gold">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user size-6" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                </span>
+                <span class="font-display text-xl">Autónomos</span>
+              </li>
+            </ul>
+          </div>
+          <div class="mt-16 grid items-center gap-8 border-t border-cream/15 pt-12 lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-16">
+            <p class="leading-relaxed text-cream/85">Queremos ser tu Asesoría en Sevilla, llámanos y te demostraremos que puedes confiar en nosotros. Todas tus actividades económicas estarán en las mejores manos y tendrás una atención personalizada que te permitirá preocuparte sólo de tu negocio. Nosotros nos ocupamos del resto.</p>
+            <a href="tel:+34954830928" class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer transition-colors focus-visible:outline-hidden focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 rounded-full bg-gold font-semibold text-navy shadow-(--shadow-gold) hover:bg-gold/90 focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-background h-12 px-7 text-[0.95rem] justify-self-start">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg>
+              954 830 928
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Nosotros -->
+      <section id="nosotros" class="section-y bg-secondary">
+        <div class="container grid items-center gap-14 lg:grid-cols-[1fr_1.1fr] lg:gap-20">
+          <div class="relative">
+            <div class="absolute -bottom-5 -left-5 hidden h-2/3 w-2/3 rounded-2xl border border-gold md:block" aria-hidden="true"></div>
+            <img src="img/oficina-escribano.jpg" alt="Recepción de la oficina de Escribano Asesores en Écija" loading="lazy" width="1472" height="1104" class="relative aspect-4/3 w-full rounded-2xl object-cover shadow-lift" />
+          </div>
+          <div>
+            <p class="eyebrow text-gold-ink">Nuestra trayectoria</p>
+            <h2 class="mt-5">La experiencia marca la diferencia.</h2>
+            <div class="mt-10 grid gap-10 sm:grid-cols-[minmax(0,1fr)_auto] sm:gap-12">
+              <div>
+                <p class="leading-relaxed text-muted-foreground">Con más de 35 años de trayectoria, en Escribano Asesores ofrecemos un servicio cercano, profesional y comprometido, acompañando a empresas, autónomos y particulares en cada paso.</p>
+                <a class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer transition-colors focus-visible:outline-hidden focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 rounded-full bg-gold font-semibold text-navy shadow-(--shadow-gold) hover:bg-gold/90 focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-background h-12 px-7 text-[0.95rem] mt-9" href="#contacto">
+                  Más sobre nosotros
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </a>
+              </div>
+              <p class="flex flex-col border-gold/60 text-navy sm:border-l sm:pl-12">
+                <span class="font-display text-8xl leading-[0.85] font-medium tracking-tight">35<span class="align-top text-6xl">+</span></span>
+                <span class="mt-3 font-display text-4xl text-gold-ink">años</span>
+                <span class="font-display text-2xl">de experiencia</span>
+                <svg viewBox="0 0 160 14" class="mt-3 h-3.5 w-40 text-gold" fill="none" aria-hidden="true"><path d="M2 11C40 4 96 1 158 3" stroke="currentColor" stroke-width="3" stroke-linecap="round"></path></svg>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Por qué elegirnos -->
+      <section id="por-que-elegirnos" class="section-y">
+        <div class="container">
+          <div class="grid gap-10 lg:grid-cols-2 lg:gap-20">
+            <div>
+              <p class="eyebrow text-gold-ink">¿Por qué elegirnos?</p>
+              <h2 class="mt-5 text-balance">Contrata calidad y profesionalidad</h2>
+            </div>
+            <p class="leading-relaxed text-muted-foreground lg:pt-9">Somos una asesoría en Écija, que a lo largo de los años, hemos construido una sólida reputación basada en la confianza y satisfacción de nuestros clientes. Nuestra cartera de clientes satisfechos es un testimonio de nuestra excelencia y capacidad para cumplir con las expectativas más exigentes. Puedes confiar en nosotros para ofrecerte un servicio confiable, ético y profesional en todo momento.</p>
+          </div>
+          <ul class="mt-16 grid gap-px overflow-hidden rounded-2xl border border-border bg-border shadow-soft md:grid-cols-3">
+            <li class="bg-card p-9 lg:p-11">
+              <div class="flex items-center justify-between">
+                <span class="grid size-14 place-items-center rounded-xl bg-accent text-gold-ink">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-award size-7" aria-hidden="true"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"></path><circle cx="12" cy="8" r="6"></circle></svg>
+                </span>
+                <span class="font-display text-5xl text-gold/50" aria-hidden="true">01</span>
+              </div>
+              <h3 class="mt-8">Experiencia</h3>
+              <p class="mt-3 leading-relaxed text-muted-foreground">Más de 35 años y cientos de clientes satisfechos nos avalan</p>
+            </li>
+            <li class="bg-card p-9 lg:p-11">
+              <div class="flex items-center justify-between">
+                <span class="grid size-14 place-items-center rounded-xl bg-accent text-gold-ink">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-handshake size-7" aria-hidden="true"><path d="m11 17 2 2a1 1 0 1 0 3-3"></path><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"></path><path d="m21 3 1 11h-2"></path><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"></path><path d="M3 4h8"></path></svg>
+                </span>
+                <span class="font-display text-5xl text-gold/50" aria-hidden="true">02</span>
+              </div>
+              <h3 class="mt-8">Implicación</h3>
+              <p class="mt-3 leading-relaxed text-muted-foreground">Nuestros profesionales están perfectamente cualificados y se implican en los trabajos</p>
+            </li>
+            <li class="bg-card p-9 lg:p-11">
+              <div class="flex items-center justify-between">
+                <span class="grid size-14 place-items-center rounded-xl bg-accent text-gold-ink">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-target size-7" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>
+                </span>
+                <span class="font-display text-5xl text-gold/50" aria-hidden="true">03</span>
+              </div>
+              <h3 class="mt-8">Resultados</h3>
+              <p class="mt-3 leading-relaxed text-muted-foreground">Te garantizamos el mejor resultado</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- CTA de contacto a pantalla completa -->
+      <section class="cta-band" aria-labelledby="cta-title">
+        <div class="container cta-inner">
+            <div class="cta-card__top">
+              <div class="cta-card__intro">
+                <p class="eyebrow text-gold">Hablemos</p>
+                <h2 id="cta-title" class="mt-4">¿Tienes una duda? Te ayudamos hoy mismo.</h2>
+                <p class="cta-card__text mt-4">Cuéntanos tu caso y te responderemos lo antes posible.</p>
+              </div>
+              <a class="cta-btn" href="#contacto">
+                Solicitar asesoramiento
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </div>
+            <ul class="cta-contact" aria-label="Datos de contacto">
+              <li>
+                <a href="tel:+34954830928">
+                  <span class="cta-contact__icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg></span>
+                  <span class="cta-contact__body"><span class="cta-contact__label">Teléfono fijo</span><span class="cta-contact__value">954 830 928</span></span>
+                </a>
+              </li>
+              <li>
+                <a href="https://wa.me/34663803989" target="_blank" rel="noopener noreferrer">
+                  <span class="cta-contact__icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></span>
+                  <span class="cta-contact__body"><span class="cta-contact__label">Móvil / WhatsApp</span><span class="cta-contact__value">663 80 39 89</span></span>
+                </a>
+              </li>
+              <li>
+                <a href="mailto:info@escribanoasesores.es">
+                  <span class="cta-contact__icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg></span>
+                  <span class="cta-contact__body"><span class="cta-contact__label">Email</span><span class="cta-contact__value">info@escribanoasesores.es</span></span>
+                </a>
+              </li>
+              <li>
+                <a href="https://share.google/AUj00OnTvgqDT1UN2" target="_blank" rel="noopener noreferrer">
+                  <span class="cta-contact__icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg></span>
+                  <span class="cta-contact__body"><span class="cta-contact__label">Dirección</span><span class="cta-contact__value">C/ Arahales 2A, 41400 - Écija (Sevilla)</span></span>
+                </a>
+              </li>
+            </ul>
+        </div>
+      </section>
+
+      <!-- Opiniones (reseñas de Google Business) -->
+      <section id="opiniones" class="section-y bg-secondary">
+        <div class="container">
+          <div class="text-center">
+            <p class="eyebrow text-gold-ink">Reseñas de Google</p>
+            <h2 class="mt-4">Personas que confían en nosotros</h2>
+            <div class="reviews-summary">
+              <span class="review-stars" role="img" aria-label="4,8 de 5 estrellas"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg></span>
+              <strong class="reviews-score">4,8 / 5</strong>
+              <span>· 20 reseñas en Google</span>
+            </div>
+          </div>
+
+          <div class="reviews-grid">
+            <article class="review-card">
+              <span class="review-stars" role="img" aria-label="5 estrellas"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg></span>
+              <blockquote>«Grandes profesionales, siempre solucionan nuestras dudas y nos asesoran en todo momento».</blockquote>
+              <footer class="review-meta">
+                <span class="review-avatar" aria-hidden="true">JL</span>
+                <span class="review-info">
+                  <span class="review-author">Jose Luis Castilla</span>
+                  <span class="review-source"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.611 20.083H42V20H24v8h11.303c-1.649 4.657-6.08 8-11.303 8-6.627 0-12-5.373-12-12s5.373-12 12-12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4 12.955 4 4 12.955 4 24s8.955 20 20 20 20-8.955 20-20c0-1.341-.138-2.65-.389-3.917z"/><path fill="#FF3D00" d="m6.306 14.691 6.571 4.819C14.655 15.108 18.961 12 24 12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4 16.318 4 9.656 8.337 6.306 14.691z"/><path fill="#4CAF50" d="M24 44c5.166 0 9.86-1.977 13.409-5.192l-6.19-5.238C29.211 35.091 26.715 36 24 36c-5.202 0-9.619-3.317-11.283-7.946l-6.522 5.025C9.505 39.556 16.227 44 24 44z"/><path fill="#1976D2" d="M43.611 20.083H42V20H24v8h11.303c-.792 2.237-2.231 4.166-4.087 5.571l6.19 5.238C36.971 39.205 44 34 44 24c0-1.341-.138-2.65-.389-3.917z"/></svg>Reseña en Google</span>
+                </span>
+              </footer>
+            </article>
+            <article class="review-card">
+              <span class="review-stars" role="img" aria-label="5 estrellas"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg></span>
+              <blockquote>«Asesoría 100% recomendada. Grandes profesionales y buenas personas. Están siempre a la disposición del cliente para prestar ayuda inmediata, con rapidez y eficacia».</blockquote>
+              <footer class="review-meta">
+                <span class="review-avatar" aria-hidden="true">PB</span>
+                <span class="review-info">
+                  <span class="review-author">Paula Bermudo Cano</span>
+                  <span class="review-source"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.611 20.083H42V20H24v8h11.303c-1.649 4.657-6.08 8-11.303 8-6.627 0-12-5.373-12-12s5.373-12 12-12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4 12.955 4 4 12.955 4 24s8.955 20 20 20 20-8.955 20-20c0-1.341-.138-2.65-.389-3.917z"/><path fill="#FF3D00" d="m6.306 14.691 6.571 4.819C14.655 15.108 18.961 12 24 12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4 16.318 4 9.656 8.337 6.306 14.691z"/><path fill="#4CAF50" d="M24 44c5.166 0 9.86-1.977 13.409-5.192l-6.19-5.238C29.211 35.091 26.715 36 24 36c-5.202 0-9.619-3.317-11.283-7.946l-6.522 5.025C9.505 39.556 16.227 44 24 44z"/><path fill="#1976D2" d="M43.611 20.083H42V20H24v8h11.303c-.792 2.237-2.231 4.166-4.087 5.571l6.19 5.238C36.971 39.205 44 34 44 24c0-1.341-.138-2.65-.389-3.917z"/></svg>Reseña en Google</span>
+                </span>
+              </footer>
+            </article>
+            <article class="review-card">
+              <span class="review-stars" role="img" aria-label="5 estrellas"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg></span>
+              <blockquote>«El trato es estupendo, resolvieron mis gestiones muy rápido y sin tener que desplazarme, todo por correo electrónico. Muy contenta».</blockquote>
+              <footer class="review-meta">
+                <span class="review-avatar" aria-hidden="true">FL</span>
+                <span class="review-info">
+                  <span class="review-author">Fátima L. S.</span>
+                  <span class="review-source"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.611 20.083H42V20H24v8h11.303c-1.649 4.657-6.08 8-11.303 8-6.627 0-12-5.373-12-12s5.373-12 12-12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4 12.955 4 4 12.955 4 24s8.955 20 20 20 20-8.955 20-20c0-1.341-.138-2.65-.389-3.917z"/><path fill="#FF3D00" d="m6.306 14.691 6.571 4.819C14.655 15.108 18.961 12 24 12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4 16.318 4 9.656 8.337 6.306 14.691z"/><path fill="#4CAF50" d="M24 44c5.166 0 9.86-1.977 13.409-5.192l-6.19-5.238C29.211 35.091 26.715 36 24 36c-5.202 0-9.619-3.317-11.283-7.946l-6.522 5.025C9.505 39.556 16.227 44 24 44z"/><path fill="#1976D2" d="M43.611 20.083H42V20H24v8h11.303c-.792 2.237-2.231 4.166-4.087 5.571l6.19 5.238C36.971 39.205 44 34 44 24c0-1.341-.138-2.65-.389-3.917z"/></svg>Reseña en Google</span>
+                </span>
+              </footer>
+            </article>
+            <article class="review-card">
+              <span class="review-stars" role="img" aria-label="5 estrellas"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg></span>
+              <blockquote>«Acudí por un problema laboral para realizar varias consultas y demás. El trato fue excelente, resolvieron todos mis interrogantes y me asesoraron laboralmente sobre cómo debería proceder».</blockquote>
+              <footer class="review-meta">
+                <span class="review-avatar" aria-hidden="true">LA</span>
+                <span class="review-info">
+                  <span class="review-author">Laura Afán</span>
+                  <span class="review-source"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.611 20.083H42V20H24v8h11.303c-1.649 4.657-6.08 8-11.303 8-6.627 0-12-5.373-12-12s5.373-12 12-12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4 12.955 4 4 12.955 4 24s8.955 20 20 20 20-8.955 20-20c0-1.341-.138-2.65-.389-3.917z"/><path fill="#FF3D00" d="m6.306 14.691 6.571 4.819C14.655 15.108 18.961 12 24 12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4 16.318 4 9.656 8.337 6.306 14.691z"/><path fill="#4CAF50" d="M24 44c5.166 0 9.86-1.977 13.409-5.192l-6.19-5.238C29.211 35.091 26.715 36 24 36c-5.202 0-9.619-3.317-11.283-7.946l-6.522 5.025C9.505 39.556 16.227 44 24 44z"/><path fill="#1976D2" d="M43.611 20.083H42V20H24v8h11.303c-.792 2.237-2.231 4.166-4.087 5.571l6.19 5.238C36.971 39.205 44 34 44 24c0-1.341-.138-2.65-.389-3.917z"/></svg>Reseña en Google</span>
+                </span>
+              </footer>
+            </article>
+            <article class="review-card">
+              <span class="review-stars" role="img" aria-label="5 estrellas"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg></span>
+              <blockquote>«Trato inmejorable, siempre están atentos a tus consultas, los llamas y están ahí para ayudarte, lo recomiendo».</blockquote>
+              <footer class="review-meta">
+                <span class="review-avatar" aria-hidden="true">JA</span>
+                <span class="review-info">
+                  <span class="review-author">José Antonio</span>
+                  <span class="review-source"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.611 20.083H42V20H24v8h11.303c-1.649 4.657-6.08 8-11.303 8-6.627 0-12-5.373-12-12s5.373-12 12-12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4 12.955 4 4 12.955 4 24s8.955 20 20 20 20-8.955 20-20c0-1.341-.138-2.65-.389-3.917z"/><path fill="#FF3D00" d="m6.306 14.691 6.571 4.819C14.655 15.108 18.961 12 24 12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4 16.318 4 9.656 8.337 6.306 14.691z"/><path fill="#4CAF50" d="M24 44c5.166 0 9.86-1.977 13.409-5.192l-6.19-5.238C29.211 35.091 26.715 36 24 36c-5.202 0-9.619-3.317-11.283-7.946l-6.522 5.025C9.505 39.556 16.227 44 24 44z"/><path fill="#1976D2" d="M43.611 20.083H42V20H24v8h11.303c-.792 2.237-2.231 4.166-4.087 5.571l6.19 5.238C36.971 39.205 44 34 44 24c0-1.341-.138-2.65-.389-3.917z"/></svg>Reseña en Google</span>
+                </span>
+              </footer>
+            </article>
+            <article class="review-card">
+              <span class="review-stars" role="img" aria-label="5 estrellas"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg></span>
+              <blockquote>«Excelente asesoría. Desde el primer momento me sentí bien atendida y acompañada en todo el proceso. Quiero destacar especialmente la amabilidad de Esteban, siempre dispuesto a ayudar, explicar cada detalle con paciencia y con un trato cercano que da mucha confianza. Sin duda, un servicio profesional y humano. ¡Totalmente recomendable!»</blockquote>
+              <footer class="review-meta">
+                <span class="review-avatar" aria-hidden="true">SG</span>
+                <span class="review-info">
+                  <span class="review-author">Soledad Garrote Requejo</span>
+                  <span class="review-source"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.611 20.083H42V20H24v8h11.303c-1.649 4.657-6.08 8-11.303 8-6.627 0-12-5.373-12-12s5.373-12 12-12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4 12.955 4 4 12.955 4 24s8.955 20 20 20 20-8.955 20-20c0-1.341-.138-2.65-.389-3.917z"/><path fill="#FF3D00" d="m6.306 14.691 6.571 4.819C14.655 15.108 18.961 12 24 12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4 16.318 4 9.656 8.337 6.306 14.691z"/><path fill="#4CAF50" d="M24 44c5.166 0 9.86-1.977 13.409-5.192l-6.19-5.238C29.211 35.091 26.715 36 24 36c-5.202 0-9.619-3.317-11.283-7.946l-6.522 5.025C9.505 39.556 16.227 44 24 44z"/><path fill="#1976D2" d="M43.611 20.083H42V20H24v8h11.303c-.792 2.237-2.231 4.166-4.087 5.571l6.19 5.238C36.971 39.205 44 34 44 24c0-1.341-.138-2.65-.389-3.917z"/></svg>Reseña en Google</span>
+                </span>
+              </footer>
+            </article>
+          </div>
+
+          <div class="reviews-cta">
+            <a class="reviews-link" href="https://share.google/AUj00OnTvgqDT1UN2" target="_blank" rel="noopener noreferrer">
+              Ver todas las reseñas en Google
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contacto -->
+      <section id="contacto" class="relative isolate overflow-hidden bg-navy-deep text-cream">
+        <img src="img/ecija-atardecer.jpg" alt="" loading="lazy" width="1792" height="1008" class="absolute inset-0 -z-20 size-full object-cover object-[70%_center]" />
+        <div class="absolute inset-0 -z-10 bg-linear-to-r from-navy-deep via-navy-deep/75 to-navy-deep/15" aria-hidden="true"></div>
+        <div class="container section-y contacto-grid grid items-center gap-14 lg:gap-20">
+          <div>
+            <p class="eyebrow text-gold">Contacta con nosotros</p>
+            <h2 class="mt-5">Estamos aquí para ayudarte.</h2>
+            <p class="mt-6 leading-relaxed text-cream/85">Cuéntanos qué necesitas y encontraremos la mejor manera de ayudarte.</p>
+            <ul class="mt-12 space-y-5">
+              <li class="flex items-center gap-4">
+                <span class="grid size-12 shrink-0 place-items-center rounded-full border border-gold/50 text-gold">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone size-5" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg>
+                </span>
+                <a href="tel:+34954830928" class="min-w-0 break-words hover:text-gold">954 830 928</a>
+              </li>
+              <li class="flex items-center gap-4">
+                <span class="grid size-12 shrink-0 place-items-center rounded-full border border-gold/50 text-gold">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle size-5" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg>
+                </span>
+                <a href="https://wa.me/34663803989" target="_blank" rel="noopener noreferrer" class="min-w-0 break-words hover:text-gold">663 80 39 89 <span class="text-cream/70">· WhatsApp</span></a>
+              </li>
+              <li class="flex items-center gap-4">
+                <span class="grid size-12 shrink-0 place-items-center rounded-full border border-gold/50 text-gold">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail size-5" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path><rect x="2" y="4" width="20" height="16" rx="2"></rect></svg>
+                </span>
+                <a href="mailto:info@escribanoasesores.es" class="min-w-0 break-words hover:text-gold">info@escribanoasesores.es</a>
+              </li>
+              <li class="flex items-center gap-4">
+                <span class="grid size-12 shrink-0 place-items-center rounded-full border border-gold/50 text-gold">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin size-5" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                </span>
+                <span>C/ Arahales 2A, 41400 - Écija (Sevilla)</span>
+              </li>
+            </ul>
+          </div>
+          <form class="rounded-2xl bg-card p-7 text-navy shadow-lift sm:p-9" aria-label="Formulario de contacto">
+            <div class="grid gap-5 sm:grid-cols-2">
+              <label class="text-sm font-semibold text-navy">
+                Nombre *
+                <input required maxlength="100" autocomplete="name" class="mt-2 w-full rounded-lg border border-input bg-background px-4 py-3 text-[0.95rem] text-navy placeholder:text-muted-foreground/70 focus-visible:border-gold focus-visible:outline-hidden focus-visible:ring-3 focus-visible:ring-gold/30" name="name" />
+              </label>
+              <label class="text-sm font-semibold text-navy">
+                Teléfono
+                <input type="tel" maxlength="30" autocomplete="tel" class="mt-2 w-full rounded-lg border border-input bg-background px-4 py-3 text-[0.95rem] text-navy placeholder:text-muted-foreground/70 focus-visible:border-gold focus-visible:outline-hidden focus-visible:ring-3 focus-visible:ring-gold/30" name="phone" />
+              </label>
+              <label class="text-sm font-semibold text-navy sm:col-span-2">
+                Email *
+                <input type="email" required maxlength="255" autocomplete="email" class="mt-2 w-full rounded-lg border border-input bg-background px-4 py-3 text-[0.95rem] text-navy placeholder:text-muted-foreground/70 focus-visible:border-gold focus-visible:outline-hidden focus-visible:ring-3 focus-visible:ring-gold/30" name="email" />
+              </label>
+              <label class="text-sm font-semibold text-navy sm:col-span-2">
+                Mensaje *
+                <textarea name="message" required maxlength="1500" rows="4" class="mt-2 w-full rounded-lg border border-input bg-background px-4 py-3 text-[0.95rem] text-navy placeholder:text-muted-foreground/70 focus-visible:border-gold focus-visible:outline-hidden focus-visible:ring-3 focus-visible:ring-gold/30"></textarea>
+              </label>
+            </div>
+            <div class="mt-6 grid gap-3">
+              <label class="legal-check">
+                <input type="checkbox" name="privacy" required />
+                <span>He leído y acepto la <a href="privacidad.html" target="_blank" rel="noopener">política de privacidad</a> y consiento el tratamiento de mis datos para responder a mi consulta. *</span>
+              </label>
+              <label class="legal-check">
+                <input type="checkbox" name="marketing" />
+                <span>Quiero recibir comunicaciones comerciales de Escribano Asesores sobre servicios y novedades. (Opcional)</span>
+              </label>
+            </div>
+            <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer transition-colors focus-visible:outline-hidden focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 rounded-full bg-gold font-semibold text-navy shadow-(--shadow-gold) hover:bg-gold/90 focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-background h-12 px-7 text-[0.95rem] mt-6 w-full" type="submit">
+              Enviar mensaje
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+            </button>
+            <p class="form-status" role="status" aria-live="polite" hidden></p>
+            <p class="mt-4 text-center text-[0.8125rem] leading-relaxed text-muted-foreground">Versión de prueba: el formulario aún no está conectado. Al enviar se abrirá tu aplicación de correo con el mensaje preparado.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="border-t border-gold/40 bg-navy-deep text-cream/75">
+      <div class="container footer-grid grid gap-14 py-20 lg:grid-cols-[1.15fr_2fr] lg:gap-20">
+        <div>
+          <img src="img/logo-escribano.png" alt="Escribano Asesores · Écija" width="900" height="193" class="logo-footer" />
+          <p class="footer-about">Asesoría fiscal, contable, laboral y jurídica en Écija. Más de 35 años acompañando a empresas, autónomos y particulares.</p>
+          <p class="mt-7 font-display text-lg italic text-gold">Tu asesoría de confianza en Écija</p>
+          <ul class="mt-8 flex gap-3" aria-label="Redes sociales">
+            <li title="LinkedIn" class="grid size-10 place-items-center rounded-full bg-gold text-navy-deep">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin size-[1.1rem]" aria-label="LinkedIn"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            </li>
+            <li title="Facebook" class="grid size-10 place-items-center rounded-full bg-gold text-navy-deep">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-facebook size-[1.1rem]" aria-label="Facebook"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+            </li>
+            <li title="Instagram" class="grid size-10 place-items-center rounded-full bg-gold text-navy-deep">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-instagram size-[1.1rem]" aria-label="Instagram"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg>
+            </li>
+          </ul>
+          
+        </div>
+        <div class="grid gap-12 sm:grid-cols-3 lg:border-l lg:border-cream/10 lg:pl-20">
+          <div>
+            <h3 class="font-sans text-base font-semibold tracking-normal text-cream">Servicios</h3>
+            <ul class="mt-5 space-y-3.5 text-[0.95rem]">
+              <li><a class="footer-link transition-colors hover:text-gold" href="#servicios"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></svg>Empresas</a></li>
+              <li><a class="footer-link transition-colors hover:text-gold" href="#servicios"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>Particulares</a></li>
+              <li><a class="footer-link transition-colors hover:text-gold" href="#servicios"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg>Asesoría Jurídica</a></li>
+              <li><a class="footer-link transition-colors hover:text-gold" href="#servicios"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Herencias y Sucesiones</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="font-sans text-base font-semibold tracking-normal text-cream">Sobre nosotros</h3>
+            <ul class="mt-5 space-y-3.5 text-[0.95rem]">
+              <li><a class="footer-link transition-colors hover:text-gold" href="#nosotros"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 18v-7"/><path d="M11.12 2.198a2 2 0 0 1 1.76.006l7.866 3.847c.476.233.31.949-.22.949H3.474c-.53 0-.695-.716-.22-.949z"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M3 22h18"/><path d="M6 18v-7"/></svg>Nuestra historia</a></li>
+              <li class="footer-plain"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Equipo</li>
+              <li class="footer-plain"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0V4a2 2 0 0 1 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg>Blog</li>
+              <li class="footer-plain"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg>Actualidad</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="font-sans text-base font-semibold tracking-normal text-cream">Información</h3>
+            <ul class="mt-5 space-y-3.5 text-[0.95rem]">
+              <li><a class="footer-link transition-colors hover:text-gold" href="#contacto"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>Contacto</a></li>
+              <li><a class="footer-link transition-colors hover:text-gold" href="aviso-legal.html"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>Aviso legal</a></li>
+              <li><a class="footer-link transition-colors hover:text-gold" href="privacidad.html"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Política de privacidad</a></li>
+              <li><a class="footer-link transition-colors hover:text-gold" href="cookies.html"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-5-5 4 4 0 0 1-5-5"/><path d="M8.5 8.5v.01"/><path d="M16 15.5v.01"/><path d="M12 12v.01"/><path d="M11 17v.01"/><path d="M7 14v.01"/></svg>Política de cookies</a></li>
+              <li><button type="button" class="cookie-config footer-link transition-colors hover:text-gold" data-cookie-reset><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="21" x2="14" y1="4" y2="4"/><line x1="10" x2="3" y1="4" y2="4"/><line x1="21" x2="12" y1="12" y2="12"/><line x1="8" x2="3" y1="12" y2="12"/><line x1="21" x2="16" y1="20" y2="20"/><line x1="12" x2="3" y1="20" y2="20"/><line x1="14" x2="14" y1="2" y2="6"/><line x1="8" x2="8" y1="10" y2="14"/><line x1="16" x2="16" y1="18" y2="22"/></svg>Configurar cookies</button></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-contact-bar">
+  <ul class="container footer-contact-row" aria-label="Datos de contacto">
+              <li><span class="footer-contact__icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg></span><span class="footer-contact__text"><span class="footer-contact__label">Teléfono fijo</span><a href="tel:+34954830928">954 830 928</a></span></li>
+              <li><span class="footer-contact__icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></span><span class="footer-contact__text"><span class="footer-contact__label">Móvil / WhatsApp</span><a href="https://wa.me/34663803989" target="_blank" rel="noopener noreferrer">663 80 39 89</a></span></li>
+              <li><span class="footer-contact__icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg></span><span class="footer-contact__text"><span class="footer-contact__label">Email</span><a href="mailto:info@escribanoasesores.es">info@escribanoasesores.es</a></span></li>
+              <li><span class="footer-contact__icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg></span><span class="footer-contact__text"><span class="footer-contact__label">Dirección</span><span>C/ Arahales 2A, 41400 - Écija (Sevilla)</span></span></li>
+            </ul>
+      </div>
+      <div class="border-t border-cream/10">
+        <div class="container flex flex-col items-center justify-between gap-3 py-7 sm:flex-row">
+          <p class="footer-copy"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 18v-7"/><path d="M11.12 2.198a2 2 0 0 1 1.76.006l7.866 3.847c.476.233.31.949-.22.949H3.474c-.53 0-.695-.716-.22-.949z"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M3 22h18"/><path d="M6 18v-7"/></svg>© 2026 Escribano Asesores. Todos los derechos reservados.</p>
+          <a class="footer-credit" href="https://creadoreswebsevilla.com" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>Diseño Web Corporativo</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Aviso de cookies -->
+  <a class="wa-float" href="https://wa.me/34663803989" target="_blank" rel="noopener noreferrer" aria-label="Escríbenos por WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.004 3C9.377 3 4 8.377 4 15.004c0 2.117.553 4.184 1.6 6.004L4 29l8.19-1.548a11.96 11.96 0 0 0 3.814.62h.004C22.63 28.072 28 22.696 28 16.068 28 9.44 22.63 4.065 16.004 3zm0 21.78h-.003a9.94 9.94 0 0 1-5.063-1.386l-.363-.216-4.86.918.93-4.74-.237-.376a9.93 9.93 0 0 1-1.522-5.298c0-5.496 4.473-9.968 9.972-9.968 2.663 0 5.165 1.038 7.047 2.922a9.9 9.9 0 0 1 2.919 7.05c0 5.497-4.473 9.97-9.97 9.97zm5.47-7.467c-.3-.15-1.77-.874-2.045-.974-.274-.1-.474-.15-.674.15-.2.3-.774.974-.949 1.174-.175.2-.35.225-.65.075-.3-.15-1.265-.467-2.41-1.487-.89-.794-1.492-1.775-1.667-2.075-.175-.3-.019-.462.131-.611.135-.135.3-.35.45-.525.15-.175.2-.3.3-.5.1-.2.05-.375-.025-.525-.075-.15-.674-1.624-.924-2.224-.244-.584-.491-.505-.674-.514l-.574-.01c-.2 0-.524.075-.799.375-.274.3-1.048 1.024-1.048 2.498s1.073 2.898 1.223 3.098c.15.2 2.112 3.225 5.117 4.522.715.309 1.273.493 1.708.631.718.228 1.371.196 1.887.119.576-.086 1.77-.724 2.02-1.423.25-.7.25-1.3.175-1.423-.075-.125-.275-.2-.575-.35z"/></svg>
+  </a>
+
+  <div id="cookie-banner" class="cookie-banner" role="region" aria-label="Aviso de cookies" hidden>
+    <div class="container">
+      <div class="cookie-banner__inner">
+        <p>Esta web no usa cookies de analítica ni de publicidad. Solo usamos almacenamiento técnico para recordar tu decisión y tipografías de Google Fonts. Más información en la <a href="cookies.html">política de cookies</a>.</p>
+        <div class="cookie-banner__actions">
+          <button type="button" class="cookie-btn cookie-btn--primary" data-cookie-accept>Aceptar</button>
+          <button type="button" class="cookie-btn" data-cookie-reject>Solo necesarias</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Menú móvil -->
+  <div id="mobile-menu-overlay" data-state="closed" hidden class="fixed inset-0 z-50 bg-black/80 data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0"></div>
+  <div id="mobile-menu" role="dialog" aria-modal="true" aria-label="Menú" data-state="closed" hidden class="fixed z-50 gap-4 bg-background p-6 shadow-lg transition ease-in-out data-[state=closed]:duration-300 data-[state=open]:duration-500 data-[state=open]:animate-in data-[state=closed]:animate-out inset-y-0 right-0 h-full w-3/4 border-l data-[state=closed]:slide-out-to-right data-[state=open]:slide-in-from-right sm:max-w-sm w-[min(22rem,90vw)] bg-background p-8">
+    <button id="mobile-menu-close" type="button" class="absolute right-4 top-4 rounded-sm opacity-70 ring-offset-background cursor-pointer transition-opacity hover:opacity-100 focus:outline-hidden focus:ring-2 focus:ring-ring focus:ring-offset-2 disabled:pointer-events-none data-[state=open]:bg-secondary" aria-label="Cerrar menú">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x h-4 w-4" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+      <span class="sr-only">Close</span>
+    </button>
+    <h2 class="sr-only">Menú</h2>
+    <nav aria-label="Móvil" class="mt-8 flex flex-col gap-1">
+      <a href="#inicio" class="border-b border-border py-4 font-display text-2xl text-navy">Inicio</a>
+      <a href="#servicios" class="border-b border-border py-4 font-display text-2xl text-navy">Empresas</a>
+      <a href="#servicios" class="border-b border-border py-4 font-display text-2xl text-navy">Particulares</a>
+      <a href="#nosotros" class="border-b border-border py-4 font-display text-2xl text-navy">Nosotros</a>
+      <a href="#contacto" class="border-b border-border py-4 font-display text-2xl text-navy">Contacto</a>
+    </nav>
+    <a class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer transition-colors focus-visible:outline-hidden focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 rounded-full bg-gold font-semibold text-navy shadow-(--shadow-gold) hover:bg-gold/90 focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-background h-12 px-7 text-[0.95rem] mt-8 w-full btn-white-text" href="#contacto">
+      Solicitar asesoramiento
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+    </a>
+  </div>
+
+  <script src="js/consent.js" defer></script>
+  <script src="js/main.js?v=4" defer></script>
+</body>
+</html>
